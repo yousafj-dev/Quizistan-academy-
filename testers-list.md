@@ -5,7 +5,7 @@ Doston aur teachers ko APK bhejte waqt unke naam yahan note karte jao — yehi l
 
 | # | Naam | Gmail (lazmi) | Kab bheji | Feedback mila? |
 | --- | --- | --- | --- | --- |
-| 1 | Abbas | Abbaskhan@gmail.com | Friday |  |
+| 1 | Abbas | (private — sirf Play Console me) | Friday |  |
 | 2 |  |  |  |  |
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
